@@ -1,0 +1,21 @@
+/build/
+__pycache__/
+*.py[cod]
+*.fst
+*.vcd
+
+# Local architecture documentation; publish only the presentation README.
+/docs/*
+!/docs/research/
+/docs/research/*
+!/docs/research/projected-completion/
+/docs/research/projected-completion/*
+!/docs/research/projected-completion/README.md
+
+# Keep verification infrastructure and dependencies local.
+/verification/
+/tests/
+/scripts/
+
+# Local desktop tooling is not project source.
+/*.AppImage
