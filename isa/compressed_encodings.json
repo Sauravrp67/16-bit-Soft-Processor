@@ -1,0 +1,1610 @@
+[
+  {
+    "mnemonic": "C.LD",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00006000",
+    "operation_id": "OP_LD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.LD"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_p",
+      "rs1_p",
+      "c_uimm8lo",
+      "c_uimm8hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SD",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000e000",
+    "operation_id": "OP_SD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.SD"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rs1_p",
+      "rs2_p",
+      "c_uimm8hi",
+      "c_uimm8lo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.ADDIW",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00002001",
+    "operation_id": "OP_ADDIW",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rd_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.ADDIW"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_n0",
+      "c_imm6lo",
+      "c_imm6hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SRLI",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000ec03",
+    "match": "0x00008001",
+    "operation_id": "OP_SRLI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.SRLI"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "c_nzuimm6lo",
+      "c_nzuimm6hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "ci_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SRAI",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000ec03",
+    "match": "0x00008401",
+    "operation_id": "OP_SRAI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.SRAI"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "c_nzuimm6lo",
+      "c_nzuimm6hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "ci_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SUBW",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000fc63",
+    "match": "0x00009c01",
+    "operation_id": "OP_SUBW",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.SUBW"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "rs2_p"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.ADDW",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000fc63",
+    "match": "0x00009c21",
+    "operation_id": "OP_ADDW",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.ADDW"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "rs2_p"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SLLI",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00000002",
+    "operation_id": "OP_SLLI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "bits[11:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.SLLI"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_n0",
+      "c_nzuimm6hi",
+      "c_nzuimm6lo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "rd_zero_or_ci_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.LDSP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00006002",
+    "operation_id": "OP_LD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rd_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.LDSP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_n0",
+      "c_uimm9sphi",
+      "c_uimm9splo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SDSP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000e002",
+    "operation_id": "OP_SD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[6:2]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv64_c"
+    },
+    "test_ids": [
+      "ENC-C.SDSP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "c_rs2",
+      "c_uimm9sp_s"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.ADDI4SPN",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00000000",
+    "operation_id": "OP_ADDI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "addi4spn_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.ADDI4SPN"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_p",
+      "c_nzuimm10"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.LW",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00004000",
+    "operation_id": "OP_LW",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.LW"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_p",
+      "rs1_p",
+      "c_uimm7lo",
+      "c_uimm7hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SW",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000c000",
+    "operation_id": "OP_SW",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.SW"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rs1_p",
+      "rs2_p",
+      "c_uimm7lo",
+      "c_uimm7hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.NOP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000ef83",
+    "match": "0x00000001",
+    "operation_id": "OP_ADDI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.NOP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "c_nzimm6hi",
+      "c_nzimm6lo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "always",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.ADDI",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00000001",
+    "operation_id": "OP_ADDI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rd_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.ADDI"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_n0",
+      "c_nzimm6lo",
+      "c_nzimm6hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "ci_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.LI",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00004001",
+    "operation_id": "OP_ADDI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.LI"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_n0",
+      "c_imm6lo",
+      "c_imm6hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "rd_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.ADDI16SP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000ef83",
+    "match": "0x00006101",
+    "operation_id": "OP_ADDI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "x2",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "ci_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.ADDI16SP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "c_nzimm10hi",
+      "c_nzimm10lo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.LUI",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00006001",
+    "operation_id": "OP_LUI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rd_not_sp",
+      "ci_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.LUI"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_n2",
+      "c_nzimm18hi",
+      "c_nzimm18lo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "rd_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.ANDI",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000ec03",
+    "match": "0x00008801",
+    "operation_id": "OP_ANDI",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.ANDI"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "c_imm6hi",
+      "c_imm6lo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SUB",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000fc63",
+    "match": "0x00008c01",
+    "operation_id": "OP_SUB",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.SUB"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "rs2_p"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.XOR",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000fc63",
+    "match": "0x00008c21",
+    "operation_id": "OP_XOR",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.XOR"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "rs2_p"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.OR",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000fc63",
+    "match": "0x00008c41",
+    "operation_id": "OP_OR",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.OR"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "rs2_p"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.AND",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000fc63",
+    "match": "0x00008c61",
+    "operation_id": "OP_AND",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.AND"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_p",
+      "rs2_p"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.J",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000a001",
+    "operation_id": "OP_JAL",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "x0",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.J"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "c_imm12"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.BEQZ",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000c001",
+    "operation_id": "OP_BEQ",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "x0",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.BEQZ"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rs1_p",
+      "c_bimm9lo",
+      "c_bimm9hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.BNEZ",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000e001",
+    "operation_id": "OP_BNE",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "x0",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.BNEZ"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rs1_p",
+      "c_bimm9lo",
+      "c_bimm9hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.LWSP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00004002",
+    "operation_id": "OP_LW",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rd_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.LWSP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_n0",
+      "c_uimm8sphi",
+      "c_uimm8splo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.JR",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000f07f",
+    "match": "0x00008002",
+    "operation_id": "OP_JALR",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "bits[11:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "x0",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rd_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.JR"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rs1_n0"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.MV",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000f003",
+    "match": "0x00008002",
+    "operation_id": "OP_ADD",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[6:2]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rs2_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.MV"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_n0",
+      "c_rs2_n0"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "rd_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.EBREAK",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000ffff",
+    "match": "0x00009002",
+    "operation_id": "OP_EBREAK",
+    "execution_class": "EXEC_SYS",
+    "operand_roles": [],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.EBREAK"
+    ],
+    "family": "compressed",
+    "encoding_fields": [],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.JALR",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000f07f",
+    "match": "0x00009002",
+    "operation_id": "OP_JALR",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "bits[11:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "x1",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rd_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.JALR"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "c_rs1_n0"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.ADD",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000f003",
+    "match": "0x00009002",
+    "operation_id": "OP_ADD",
+    "execution_class": "EXEC_INT",
+    "operand_roles": [
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[6:2]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[11:7]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [
+      "rs2_nonzero"
+    ],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.ADD"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rd_rs1_n0",
+      "c_rs2_n0"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "rd_zero",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.SWSP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000c002",
+    "operation_id": "OP_SW",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[6:2]",
+        "class": "INT"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c"
+    },
+    "test_ids": [
+      "ENC-C.SWSP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "c_rs2",
+      "c_uimm8sp_s"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.FLD",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00002000",
+    "operation_id": "OP_FLD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "8+bits[4:2]",
+        "class": "FP"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [
+      "FS"
+    ],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c_d"
+    },
+    "test_ids": [
+      "ENC-C.FLD"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "fd_p",
+      "rs1_p",
+      "c_uimm8lo",
+      "c_uimm8hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.FSD",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000a000",
+    "operation_id": "OP_FSD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "8+bits[9:7]",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "8+bits[4:2]",
+        "class": "FP"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [
+      "FS"
+    ],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c_d"
+    },
+    "test_ids": [
+      "ENC-C.FSD"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "rs1_p",
+      "fs2_p",
+      "c_uimm8lo",
+      "c_uimm8hi"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.FLDSP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x00002002",
+    "operation_id": "OP_FLD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      },
+      {
+        "role": "dst",
+        "field": "bits[11:7]",
+        "class": "FP"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [
+      "FS"
+    ],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c_d"
+    },
+    "test_ids": [
+      "ENC-C.FLDSP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "fd",
+      "c_uimm9sphi",
+      "c_uimm9splo"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  },
+  {
+    "mnemonic": "C.FSDSP",
+    "extension": "C",
+    "extension_version": "2.0",
+    "length": 16,
+    "mask": "0x0000e003",
+    "match": "0x0000a002",
+    "operation_id": "OP_FSD",
+    "execution_class": "EXEC_MEM",
+    "operand_roles": [
+      {
+        "role": "src",
+        "field": "x2",
+        "class": "INT"
+      },
+      {
+        "role": "src",
+        "field": "bits[6:2]",
+        "class": "FP"
+      }
+    ],
+    "immediate_format": "RV64C_FIELD_PERMUTATION",
+    "static_constraints": [],
+    "state_dependencies": [
+      "FS"
+    ],
+    "ordering_requirements": [],
+    "reference": {
+      "spec": "https://docs.riscv.org/reference/isa/v20260120/",
+      "encoding_file": "rv_c_d"
+    },
+    "test_ids": [
+      "ENC-C.FSDSP"
+    ],
+    "family": "compressed",
+    "encoding_fields": [
+      "c_fs2",
+      "c_uimm9sp_s"
+    ],
+    "vector_widths": null,
+    "state_dependency_conditions": {},
+    "hint_predicate": "never",
+    "alias_policy": "Disjoint after fixed mask and static_constraints; HINTs remain legal."
+  }
+]

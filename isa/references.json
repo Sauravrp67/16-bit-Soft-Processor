@@ -1,0 +1,87 @@
+{
+  "riscv_opcodes": {
+    "url": "https://github.com/riscv/riscv-opcodes",
+    "commit": "c9506831ba293ef70f1b82f5d707b500f4f90fc7",
+    "license": "BSD-3-Clause",
+    "files": [
+      "rv_i",
+      "rv64_i",
+      "rv_m",
+      "rv64_m",
+      "rv_a",
+      "rv64_a",
+      "rv_f",
+      "rv64_f",
+      "rv_d",
+      "rv64_d",
+      "rv_v",
+      "rv_zicsr",
+      "rv_zifencei",
+      "rv_zicbo",
+      "rv_system",
+      "rv_c",
+      "rv64_c",
+      "rv_c_d"
+    ]
+  },
+  "isa": {
+    "release": "20260120",
+    "url": "https://docs.riscv.org/reference/isa/v20260120/",
+    "versions": {
+      "I": "2.1",
+      "M": "2.0",
+      "A": "2.1",
+      "F": "2.2",
+      "D": "2.2",
+      "C": "2.0",
+      "V": "1.0",
+      "Zicsr": "2.0",
+      "Zifencei": "2.0",
+      "Zicbom": "1.0",
+      "Zicntr": "2.0",
+      "Machine": "1.13"
+    }
+  },
+  "spike": {
+    "url": "https://github.com/riscv-software-src/riscv-isa-sim",
+    "commit": "5d6a5a45bbd7f1065737ae48fda93f6a7dbf8381",
+    "license": "BSD-3-Clause (see vendor/spike/LICENSE)",
+    "scope": "Unmodified insn_t field extraction for independent immediate/link-length checks; not full processor execution",
+    "softfloat_commit": "afdc157e71f0d97508301ac0965defead49c679b"
+  },
+  "Zicntr": {
+    "encoding": "Zicsr CSR instructions, no separate opcode",
+    "required_rv64_csrs": {
+      "cycle": "0xc00",
+      "time": "0xc01",
+      "instret": "0xc02"
+    },
+    "validation": "Ordered CSR execution enforces read-only, access permissions and implementation; decoder preserves all 12 address bits and encoded read/write intent."
+  },
+  "vendored_sha256": {
+    "vendor/spike/LICENSE": "c65e436d18972c9c4bd192494fe4870bd2e158179474975b80a3559f27631632",
+    "vendor/riscv-opcodes/LICENSE": "1b24700313c5720c31e52f914d80c3e652f4b0abd4410d37755165d73d79acc4",
+    "vendor/riscv-opcodes/extensions/rv_v": "b552c027ecff20f95dced8e3ef51ddafff55c6bd6b5d5a06556c9a7675d66303",
+    "vendor/riscv-opcodes/extensions/rv_zicsr": "dd8cc0e2c32fb5658d4aa719cef6ab1b714e2145ba071c9aeb382d9963e4901f",
+    "vendor/riscv-opcodes/extensions/rv_c": "f97db59ffe15873bf4af8ab53694f703a90d582c2602ee876d8578824b1feda8",
+    "vendor/riscv-opcodes/extensions/rv_system": "4a58b5f0c908d7b748abbeb9df8335dbc53650ea284b738e4351afd49755e646",
+    "vendor/riscv-opcodes/extensions/rv_d": "924de36aace5f0d50cb8b1a503cab161354f04ee90a62f760b97f22b107f0d23",
+    "vendor/riscv-opcodes/extensions/rv_zifencei": "be2d8f7286e06fadafffbde14656e6adb3f923ce704ea0829229d3a3b5f35758",
+    "vendor/riscv-opcodes/extensions/rv_m": "1a53ea03820b7044de4f0f04d207c1e4fc0ced46deb2c6ed4a3ca268fa37ddbe",
+    "vendor/riscv-opcodes/extensions/rv64_d": "2112d5ec2c20c7eb09406d8e3b3f9d258a264202f139aa4ba409e58ddb270218",
+    "vendor/riscv-opcodes/extensions/rv64_i": "262cbd0884fe1383fcb7c42070cbc73e309d0452ff8d00b38452a4dee7cfa7f5",
+    "vendor/riscv-opcodes/extensions/rv64_m": "112bf223a31b7cc51761ce1572a8a35c2502ab2c5a6e318db80c0601b587480e",
+    "vendor/riscv-opcodes/extensions/rv_zicbo": "5c4caf494e3472fbd9ac0ca2b7120073eb3adf075ce2dee425a0e3f1a743cf91",
+    "vendor/riscv-opcodes/extensions/rv64_f": "452172165923f2e0e5c20c22e93a4b8fc35f4c2d93b73ae9d231da21faad354e",
+    "vendor/riscv-opcodes/extensions/rv64_c": "1c51536f890d0ab1dec9b75980ef1e71ce03194eeb99f294c86d1b337807f284",
+    "vendor/riscv-opcodes/extensions/rv64_a": "819e0487131bc97cfc0b6f3de62390f2f9936b43e80aef7c6cec14fbe7c7a1b6",
+    "vendor/riscv-opcodes/extensions/rv_f": "1e6f67b38e8f5e0163695b9d8118578962fdd99d8ec1db1ed11da3dea179f093",
+    "vendor/riscv-opcodes/extensions/rv_i": "146e297ddbe346f325d993aaf56d7006f1bfde39df584b888b221543def17b97",
+    "vendor/riscv-opcodes/extensions/rv_c_d": "f04a9a22da4fe7b4e18cffaf54be10c4806abad90d93827b969451bb0799fa10",
+    "vendor/riscv-opcodes/extensions/rv_a": "d9eaa988c4779ca352d9da9eabacf6c71771d0b81e04b234302627f69e0863d9",
+    "vendor/spike/berkeley-softfloat-3/COPYING.txt": "145ea96b4a4a04a1a7738d2a2bf9e830f861971e69606187b018d9e8fc0b95c7",
+    "vendor/spike/softfloat/softfloat_types.h": "ab66c2def72a662e066847d40c0a2bb305af9d9b06fe2fed1c67438e0713c232",
+    "vendor/spike/riscv/decode.h": "671a006d1dc9bdb92c29f6007470733f8a4df95d2712bb285f1f6304aae51190",
+    "vendor/spike/berkeley-softfloat-3/source/include/softfloat_types.h": "554233f87179dd7ef6c0d8f3b0f00d39a0cd452d8c4e22cc1b3adca2d8dc2d0a"
+  }
+}
