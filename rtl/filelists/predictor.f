@@ -1,0 +1,9 @@
+rtl/pkg/eisoc_predictor_pkg.sv
+rtl/core/frontend/predictor/eisoc_bht.sv
+rtl/core/frontend/predictor/eisoc_btb.sv
+rtl/core/frontend/predictor/eisoc_ras.sv
+rtl/core/frontend/predictor/eisoc_ras_recovery.sv
+rtl/core/frontend/predictor/eisoc_branch_predecode.sv
+rtl/core/frontend/predictor/eisoc_prediction_select.sv
+rtl/core/frontend/predictor/eisoc_predictor_training.sv
+rtl/core/frontend/predictor/eisoc_branch_predictor.sv
