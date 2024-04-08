@@ -1,0 +1,11 @@
+rtl/core/frontend/decode/eisoc_decode_buffer.sv
+rtl/core/frontend/decode/eisoc_decode_lane.sv
+rtl/core/frontend/decode/eisoc_decode_unit.sv
+rtl/core/frontend/decode/eisoc_fp_decode.sv
+rtl/core/frontend/decode/eisoc_imm_gen.sv
+rtl/core/frontend/decode/eisoc_instruction_decoder.sv
+rtl/core/frontend/decode/eisoc_integer_decode.sv
+rtl/core/frontend/decode/eisoc_memory_decode.sv
+rtl/core/frontend/decode/eisoc_rvc_decompress.sv
+rtl/core/frontend/decode/eisoc_system_decode.sv
+rtl/core/frontend/decode/eisoc_vector_decode.sv
