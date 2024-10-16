@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="740" height="810" viewBox="0 0 740 810">
+<title>EISoC System Overview — L0</title><desc>Hardware-software ecosystem for EISoC, showing workload optimization, compilation, RTL simulation and robotics environment. All text, blocks and connectors are editable.</desc><defs>
+<marker id="end-p" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#7363bf"/></marker>
+<marker id="start-p" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L0 4 L8 8 Z" fill="#7363bf"/></marker>
+<marker id="end-b" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#287caa"/></marker>
+<marker id="start-b" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L0 4 L8 8 Z" fill="#287caa"/></marker>
+<marker id="end-c" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker>
+<marker id="start-c" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L0 4 L8 8 Z" fill="#64748b"/></marker>
+</defs>
+<text x="22" y="29" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#233247">EISoC System Overview</text>
+<text x="23" y="47" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" fill="#233247">RISC-V based SoC for Efficient Edge AI</text>
+<text x="717" y="30" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#53677c">L0  |  System Overview</text>
+<g id="ml-workloads">
+<rect x="108" y="66" width="524" height="52" rx="5" fill="#e6efcb" stroke="#879bb0" stroke-width="1"/>
+<text x="370.0" y="89.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#233247">ML Workloads</text>
+<text x="370.0" y="104.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Examples: SmolVLA, VLM, WAM</text>
+</g>
+<g id="model-optimization">
+<rect x="108" y="139" width="524" height="52" rx="5" fill="#fff1ce" stroke="#879bb0" stroke-width="1"/>
+<text x="370.0" y="162.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#233247">Hardware-Aware Model Optimization</text>
+<text x="370.0" y="177.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Quantization, Fusion, Adaptation</text>
+</g>
+<g id="compiler">
+<rect x="108" y="212" width="524" height="52" rx="5" fill="#d5f2e5" stroke="#879bb0" stroke-width="1"/>
+<text x="370.0" y="235.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#233247">MLIR and LLVM Compiler Toolchain</text>
+<text x="370.0" y="250.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Scalar, Vector and Tensor Lowering</text>
+</g>
+<g id="elf">
+<rect x="190" y="285" width="360" height="36" rx="5" fill="#e8e1f3" stroke="#879bb0" stroke-width="1"/>
+<text x="370.0" y="307.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#233247">Bare-Metal RISC-V ELF</text>
+</g>
+<rect x="23" y="345" width="694" height="299" rx="7" fill="#f5f8fa" stroke="#879bb0" stroke-width="1"/>
+<text x="37" y="366" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#233247">Verilator Simulation Environment</text>
+<rect x="42" y="379" width="656" height="119" rx="6" fill="#e1edf6" stroke="#879bb0" stroke-width="1"/>
+<text x="55" y="396" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" fill="#233247">EISoC RTL</text>
+<text x="685" y="396" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="10" font-weight="400" fill="#53677c">Hardware under simulation</text>
+<g id="cpu">
+<rect x="55" y="406" width="203" height="34" rx="5" fill="#e6efcb" stroke="#879bb0" stroke-width="1"/>
+<text x="156.5" y="427.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#233247">Superscalar OoO Core</text>
+</g>
+<g id="rvv">
+<rect x="268" y="406" width="203" height="34" rx="5" fill="#d5f2e5" stroke="#879bb0" stroke-width="1"/>
+<text x="369.5" y="427.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#233247">Native RVV Backend</text>
+</g>
+<g id="tensor">
+<rect x="481" y="406" width="204" height="34" rx="5" fill="#f8d989" stroke="#879bb0" stroke-width="1"/>
+<text x="583.0" y="427.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#233247">Tensor Engine</text>
+</g>
+<g id="memory">
+<rect x="55" y="448" width="309" height="35" rx="5" fill="#cfe6f3" stroke="#879bb0" stroke-width="1"/>
+<text x="209.5" y="469.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#233247">Memory Hierarchy</text>
+</g>
+<g id="system-control">
+<rect x="374" y="448" width="311" height="35" rx="5" fill="#e8e1f3" stroke="#879bb0" stroke-width="1"/>
+<text x="529.5" y="469.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#233247">System Control</text>
+</g>
+<rect x="42" y="528" width="656" height="101" rx="6" fill="#f0edf6" stroke="#879bb0" stroke-width="1"/>
+<text x="55" y="546" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" fill="#233247">C++ Simulation Harness</text>
+<text x="685" y="546" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="10" font-weight="400" fill="#53677c">Host-side simulation services</text>
+<g id="dram">
+<rect x="55" y="563" width="150" height="51" rx="5" fill="#faf8fc" stroke="#879bb0" stroke-width="1"/>
+<text x="130.0" y="585.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#233247">DRAM Model</text>
+<text x="130.0" y="600.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Memory requests</text>
+</g>
+<g id="loader">
+<rect x="215" y="563" width="150" height="51" rx="5" fill="#faf8fc" stroke="#879bb0" stroke-width="1"/>
+<text x="290.0" y="585.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#233247">ELF Loader</text>
+<text x="290.0" y="600.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Program loading</text>
+</g>
+<g id="trace">
+<rect x="375" y="563" width="150" height="51" rx="5" fill="#faf8fc" stroke="#879bb0" stroke-width="1"/>
+<text x="450.0" y="585.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#233247">Traces</text>
+<text x="450.0" y="600.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Execution tracing</text>
+</g>
+<g id="io">
+<rect x="535" y="563" width="150" height="51" rx="5" fill="#faf8fc" stroke="#879bb0" stroke-width="1"/>
+<text x="610.0" y="585.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#233247">I/O</text>
+<text x="610.0" y="600.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Environment bridge</text>
+</g>
+<rect x="108" y="691" width="524" height="72" rx="6" fill="#e0eff7" stroke="#879bb0" stroke-width="1"/>
+<text x="370" y="712" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#233247">Robotics Environment (Example)</text>
+<text x="370" y="729" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" fill="#233247">MuJoCo, LIBERO</text>
+<text x="370" y="746" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#233247">Closed-loop observation and action exchange</text>
+<path d="M370 118 V139" fill="none" stroke="#7363bf" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-p)"/>
+<path d="M370 191 V212" fill="none" stroke="#7363bf" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-p)"/>
+<path d="M370 264 V285" fill="none" stroke="#7363bf" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-p)"/>
+<path d="M190 303 H31 V555 H290 V563" fill="none" stroke="#7363bf" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-p)"/>
+<text x="38" y="335" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" font-weight="400" fill="#7363bf">Executable image</text>
+<path d="M363 528 L363 498" fill="none" stroke="#287caa" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-b)"/>
+<path d="M377 498 L377 528" fill="none" stroke="#287caa" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-b)"/>
+<text x="389" y="517" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" font-weight="400" fill="#287caa">Simulated bus and I/O</text>
+<path d="M305 691 L305 629" fill="none" stroke="#287caa" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-b)"/>
+<path d="M435 629 L435 691" fill="none" stroke="#287caa" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-b)"/>
+<text x="295" y="670" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#287caa">Observations</text>
+<text x="445" y="670" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#287caa">Robot Actions</text>
+<path d="M109 789 H134" fill="none" stroke="#7363bf" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-p)"/>
+<text x="142" y="793" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="400" fill="#53677c">Compilation and program loading</text>
+<path d="M432 789 H457" fill="none" stroke="#287caa" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#start-b)" marker-end="url(#end-b)"/>
+<text x="465" y="793" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="400" fill="#53677c">Simulation and runtime data</text>
+</svg>

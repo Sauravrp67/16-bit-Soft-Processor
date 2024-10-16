@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="595" viewBox="0 0 820 595"><title>EISoC High-Level SoC Architecture (L1)</title><desc>Editable high-level architecture showing compute subsystems, context-aware memory, interconnect and system management.</desc><defs>
+<marker id="b-1" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#287caa"/></marker>
+<marker id="b-0" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L0 4 L8 8 Z" fill="#287caa"/></marker>
+<marker id="o-1" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#b96b22"/></marker>
+<marker id="o-0" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L0 4 L8 8 Z" fill="#b96b22"/></marker>
+<marker id="g-1" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker>
+<marker id="g-0" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8 0 L0 4 L8 8 Z" fill="#64748b"/></marker>
+</defs>
+<text x="22" y="28" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#233247">EISoC High-Level SoC Architecture</text>
+<text x="23" y="46" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" fill="#233247">RISC-V based SoC for Efficient Edge AI</text>
+<text x="798" y="28" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="400" fill="#53677c">L1  |  SoC Architecture</text>
+<rect x="17" y="60" width="786" height="465" rx="7" fill="#f5f8fa" stroke="#879bb0" stroke-width="1"/>
+<text x="30" y="79" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#233247">EISoC</text>
+<rect x="56" y="103" width="300" height="137" rx="6" fill="#d5f2e5" stroke="#879bb0" stroke-width="1"/>
+<text x="68" y="121" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#233247">Superscalar OoO RISC-V Core</text>
+<g id="scalar">
+<rect x="68" y="132" width="135" height="42" rx="5" fill="#e9f7f0" stroke="#879bb0" stroke-width="1"/>
+<text x="135.5" y="157.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Scalar Execution</text>
+</g>
+<g id="rvv">
+<rect x="209" y="132" width="135" height="42" rx="5" fill="#e9f7f0" stroke="#879bb0" stroke-width="1"/>
+<text x="276.5" y="151.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Native OoO RVV</text>
+<text x="276.5" y="165.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9.4" font-weight="400" fill="#233247">RVV 1.0</text>
+</g>
+<g id="cache-access">
+<rect x="68" y="183" width="276" height="43" rx="5" fill="#f1f8f3" stroke="#879bb0" stroke-width="1"/>
+<text x="206.0" y="202.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Cache Access</text>
+<text x="206.0" y="216.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9.4" font-weight="400" fill="#233247">Instruction and data memory</text>
+</g>
+<rect x="464" y="103" width="300" height="137" rx="6" fill="#d3edf1" stroke="#879bb0" stroke-width="1"/>
+<text x="476" y="121" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#233247">Tensor Offload Subsystem</text>
+<g id="scheduler">
+<rect x="476" y="132" width="276" height="31" rx="5" fill="#ffe5c8" stroke="#879bb0" stroke-width="1"/>
+<text x="614.0" y="151.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Deadline-Aware Command Scheduler</text>
+</g>
+<g id="tensor">
+<rect x="476" y="169" width="276" height="29" rx="5" fill="#f8d989" stroke="#879bb0" stroke-width="1"/>
+<text x="614.0" y="187.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Tensor Engine</text>
+</g>
+<g id="preemption">
+<rect x="476" y="204" width="135" height="24" rx="5" fill="#e8e1f3" stroke="#879bb0" stroke-width="1"/>
+<text x="543.5" y="220.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#233247">Preemption</text>
+</g>
+<g id="dma">
+<rect x="617" y="204" width="135" height="24" rx="5" fill="#e1edf6" stroke="#879bb0" stroke-width="1"/>
+<text x="684.5" y="220.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#233247">Tensor DMA</text>
+</g>
+<rect x="56" y="271" width="708" height="87" rx="6" fill="#d9ebf7" stroke="#879bb0" stroke-width="1"/>
+<text x="68" y="290" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" fill="#233247">Context-Aware Memory Hierarchy</text>
+<g id="l2">
+<rect x="68" y="302" width="218" height="43" rx="5" fill="#d7e9c4" stroke="#879bb0" stroke-width="1"/>
+<text x="177.0" y="327.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Shared L2 Cache</text>
+</g>
+<g id="spm">
+<rect x="301" y="302" width="218" height="43" rx="5" fill="#f4dce8" stroke="#879bb0" stroke-width="1"/>
+<text x="410.0" y="327.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Banked Scratchpad SRAM</text>
+</g>
+<g id="residency">
+<rect x="534" y="302" width="218" height="43" rx="5" fill="#e8e1f3" stroke="#879bb0" stroke-width="1"/>
+<text x="643.0" y="327.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">Context Residency Manager</text>
+</g>
+<g id="interconnect">
+<rect x="56" y="380" width="708" height="34" rx="5" fill="#b9dfeb" stroke="#879bb0" stroke-width="1"/>
+<text x="410.0" y="401.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.4" font-weight="700" fill="#233247">System Interconnect and Memory QoS</text>
+</g>
+<rect x="56" y="438" width="410" height="75" rx="6" fill="#e8e1f3" stroke="#879bb0" stroke-width="1"/>
+<text x="68" y="456" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12.7" font-weight="700" fill="#233247">System Management and Instrumentation</text>
+<g id="mgmt-global-timer">
+<rect x="68" y="467" width="88" height="32" rx="5" fill="#f7f3fa" stroke="#879bb0" stroke-width="1"/>
+<text x="112.0" y="487.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.1" font-weight="700" fill="#233247">Global Timer</text>
+</g>
+<g id="mgmt-pmu">
+<rect x="162" y="467" width="72" height="32" rx="5" fill="#f7f3fa" stroke="#879bb0" stroke-width="1"/>
+<text x="198.0" y="487.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.1" font-weight="700" fill="#233247">PMU</text>
+</g>
+<g id="mgmt-interrupt-routing">
+<rect x="240" y="467" width="111" height="32" rx="5" fill="#f7f3fa" stroke="#879bb0" stroke-width="1"/>
+<text x="295.5" y="487.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.1" font-weight="700" fill="#233247">Interrupt Routing</text>
+</g>
+<g id="mgmt-mmio-interface">
+<rect x="357" y="467" width="97" height="32" rx="5" fill="#f7f3fa" stroke="#879bb0" stroke-width="1"/>
+<text x="405.5" y="487.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.1" font-weight="700" fill="#233247">MMIO Interface</text>
+</g>
+<rect x="492" y="438" width="272" height="75" rx="6" fill="#e1edf6" stroke="#879bb0" stroke-width="1"/>
+<text x="628" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#233247">Memory Controller</text>
+<g id="ext-if">
+<rect x="504" y="467" width="248" height="32" rx="5" fill="#f1f7fa" stroke="#879bb0" stroke-width="1"/>
+<text x="628.0" y="487.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#233247">External Memory Interface</text>
+</g>
+<g id="dram">
+<rect x="492" y="544" width="272" height="31" rx="5" fill="#cfe1f0" stroke="#879bb0" stroke-width="1"/>
+<text x="628.0" y="563.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.2" font-weight="700" fill="#233247">External DRAM</text>
+</g>
+<path d="M206 240 V271" fill="none" stroke="#287caa" stroke-width="1.45" stroke-linejoin="round"  marker-start="url(#b-0)" marker-end="url(#b-1)"/>
+<path d="M614 240 V271" fill="none" stroke="#287caa" stroke-width="1.45" stroke-linejoin="round"  marker-start="url(#b-0)" marker-end="url(#b-1)"/>
+<text x="216" y="259" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#287caa">Memory access</text>
+<text x="624" y="259" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#287caa">DMA and tensor data</text>
+<path d="M410 358 V380" fill="none" stroke="#287caa" stroke-width="1.45" stroke-linejoin="round"  marker-start="url(#b-0)" marker-end="url(#b-1)"/>
+<path d="M628 414 V438" fill="none" stroke="#287caa" stroke-width="1.45" stroke-linejoin="round"  marker-start="url(#b-0)" marker-end="url(#b-1)"/>
+<path d="M628 513 V544" fill="none" stroke="#287caa" stroke-width="1.45" stroke-linejoin="round"  marker-start="url(#b-0)" marker-end="url(#b-1)"/>
+<path d="M261 414 V438" fill="none" stroke="#b96b22" stroke-width="1.45" stroke-linejoin="round"  marker-start="url(#o-0)" marker-end="url(#o-1)"/>
+<text x="272" y="430" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#b96b22">MMIO</text>
+<path d="M356 157 H464" fill="none" stroke="#b96b22" stroke-width="1.45" stroke-linejoin="round"   marker-end="url(#o-1)"/>
+<text x="410" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="400" fill="#b96b22">Offload</text>
+<text x="410" y="151" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="400" fill="#b96b22">commands</text>
+<path d="M464 196 H356" fill="none" stroke="#64748b" stroke-width="1.45" stroke-linejoin="round" stroke-dasharray="5 3"  marker-end="url(#g-1)"/>
+<text x="410" y="188" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#64748b">Completion events</text>
+<path d="M56 478 H34 V190 H56" fill="none" stroke="#64748b" stroke-width="1.45" stroke-linejoin="round" stroke-dasharray="5 3"  marker-end="url(#g-1)"/>
+<path d="M56 499 H25 V89 H614 V103" fill="none" stroke="#64748b" stroke-width="1.45" stroke-linejoin="round" stroke-dasharray="5 3"  marker-end="url(#g-1)"/>
+<text x="435" y="84" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#64748b">Global time reference</text>
+<text transform="rotate(-90 48 345)" x="48" y="345" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#64748b">Interrupts</text>
+<path d="M24 583 H47" fill="none" stroke="#287caa" stroke-width="1.45" stroke-linejoin="round"  marker-start="url(#b-0)" marker-end="url(#b-1)"/>
+<text x="54" y="587" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#287caa">Memory and operand data</text>
+<path d="M247 583 H270" fill="none" stroke="#b96b22" stroke-width="1.45" stroke-linejoin="round"   marker-end="url(#o-1)"/>
+<text x="277" y="587" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#b96b22">Command and control</text>
+<path d="M441 583 H464" fill="none" stroke="#64748b" stroke-width="1.45" stroke-linejoin="round" stroke-dasharray="5 3"  marker-end="url(#g-1)"/>
+<text x="471" y="587" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#64748b">Status, interrupt and timing</text>
+</svg>
