@@ -1,0 +1,419 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1840" height="2203" viewBox="0 0 1840 2203" id="element-0">
+  <defs id="element-1">
+    <marker id="pend" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#7363bf" id="element-3" />
+    </marker>
+    <marker id="pstart" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 0 L0 4 L8 8 Z" fill="#7363bf" id="element-5" />
+    </marker>
+    <marker id="bend" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#287caa" id="element-7" />
+    </marker>
+    <marker id="bstart" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 0 L0 4 L8 8 Z" fill="#287caa" id="element-9" />
+    </marker>
+    <marker id="cend" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#64748b" id="element-11" />
+    </marker>
+    <marker id="cstart" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 0 L0 4 L8 8 Z" fill="#64748b" id="element-13" />
+    </marker>
+    <marker id="oend" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#b36b20" id="element-15" />
+    </marker>
+    <marker id="ostart" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="1" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 0 L0 4 L8 8 Z" fill="#b36b20" id="element-17" />
+    </marker>
+    <marker id="arrow-p" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#7363bf" id="element-19" />
+    </marker>
+    <marker id="arrow-b" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#287caa" id="element-21" />
+    </marker>
+    <marker id="arrow-c" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#64748b" id="element-23" />
+    </marker>
+  </defs>
+  <title id="element-24">EISoC Microarchitecture</title>
+  <desc id="element-25">EISoC microarchitecture overview. Core feedback is grouped into completion/fault and recovery/commit signal bundles for readability, without specifying a new physical bus. Detailed block capabilities and signal meanings are preserved as ASCII tables in eisoc_diagram_details.md and eisoc_speculative_rvv_architecture.md; memory and synchronization semantics are in efa_microarchitecture_notes.md.</desc>
+  <g id="page-and-sections" inkscape:groupmode="layer" inkscape:label="Page And Sections">
+    <rect width="1840.0" height="2203" fill="white" id="element-27" />
+    <text x="40.0" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="29.0" font-weight="700" text-anchor="start" fill="#233247" id="element-28">EISoC Microarchitecture</text>
+    <text x="40.0" y="72.0" font-family="DejaVu Sans, sans-serif" font-size="16.0" font-weight="400" text-anchor="start" fill="#233247" id="element-29">RISC-V based SoC for Efficient EdgeAI</text>
+    <rect x="30.0" y="95.0" width="1035.0" height="1173.0" rx="6.0" fill="#f8fafc" stroke="#597188" stroke-width="1.0" id="element-30" />
+    <text x="45.0" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="18.0" font-weight="700" text-anchor="start" fill="#233247" id="element-31">Superscalar Out-of-Order RV Core</text>
+    <text x="1045.0" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#233247" id="element-32">RV64GC + RVV 1.0 + Zicbom</text>
+    <rect x="1140.0" y="95.0" width="660.0" height="1173" rx="6.0" fill="#f8fafc" stroke="#597188" stroke-width="1.0" id="element-33" />
+    <text x="1155.0" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="18.0" font-weight="700" text-anchor="start" fill="#233247" id="element-34">Tensor offload subsystem</text>
+  </g>
+  <g id="front-end" inkscape:groupmode="layer" inkscape:label="Front End" transform="translate(132.5 0)">
+    <rect x="58.0" y="140.0" width="714" height="233" rx="6.0" fill="#fff2cd" stroke="#597188" stroke-width="1.0" id="element-36" />
+    <text x="73.0" y="165.0" font-family="DejaVu Sans, sans-serif" font-size="18.0" font-weight="700" text-anchor="start" fill="#233247" id="element-37">Front End</text>
+    <g id="element-39">
+      <rect x="78.0" y="192.0" width="183.0" height="44" rx="6.0" fill="#f8d98a" stroke="#597188" stroke-width="1.0" id="element-40" />
+      <text x="169.5" y="219.0" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="element-41">Branch Prediction</text>
+    </g>
+    <g id="element-43">
+      <rect x="291.0" y="192.0" width="245.0" height="44" rx="6.0" fill="#fffaf0" stroke="#597188" stroke-width="1.0" id="element-44" />
+      <text x="413.5" y="219.0" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="element-45">Fetch and Predecode</text>
+    </g>
+    <g id="element-47">
+      <rect x="566.0" y="192.0" width="185.0" height="44" rx="6.0" fill="#f5dbe6" stroke="#597188" stroke-width="1.0" id="element-48" />
+      <text x="658.5" y="219.0" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="element-49">L1 I-Cache</text>
+    </g>
+    <g id="element-52">
+      <rect x="303.5" y="273" width="220.0" height="27.0" rx="6.0" fill="#f5dbe6" stroke="#597188" stroke-width="1.0" id="element-53" />
+      <text x="413.5" y="291.5" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="element-54">Fetch buffer, FTQ</text>
+    </g>
+    <g id="element-55">
+      <rect x="303.5" y="319" width="220.0" height="43" rx="6.0" fill="#fffaf0" stroke="#597188" stroke-width="1.0" id="element-56" />
+      <text x="413.5" y="336" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247" id="element-57">4-wide Decode</text>
+      <text id="vector-uop-decomposition" x="413.5" y="351" font-family="DejaVu Sans, sans-serif" font-size="11.5" text-anchor="middle" fill="#233247">Vector µop decomposition</text>
+    </g>
+    <path d="M261 214 L291 214" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#pend)" id="element-58" />
+    <path d="M566 214 L536 214" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" id="element-59" />
+    <path d="M413.5 236 V273" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#pend)" id="element-60" />
+    <path d="M413.5 300 V319" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#pend)" id="element-61" />
+  </g>
+  <g id="tensor-offload-details" inkscape:groupmode="layer" inkscape:label="Tensor Offload Details">
+    <rect x="1170.0" y="140.0" width="600.0" height="488" rx="10.0" fill="#ffe4c7" stroke="#56677c" stroke-width="1.0" id="tensor-rect98" />
+    <text x="1185.0" y="166.0" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="start" fill="#233247" id="tensor-text98">Deadline-aware command scheduler</text>
+    <rect x="1190.0" y="178.0" width="560.0" height="48.0" rx="5.0" fill="#fff9f0" stroke="#34455b" stroke-width="1.0" id="tensor-rect99" />
+    <text x="1470.0" y="199" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text99">Command / MMIO Interface</text>
+    <rect x="1190.0" y="240.0" width="270.0" height="48" rx="5.0" fill="#f7d9b3" stroke="#34455b" stroke-width="1.0" id="tensor-rect100" />
+    <text x="1325.0" y="259" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text100">Perception Queue</text>
+    <rect x="1480.0" y="240.0" width="270.0" height="48" rx="5.0" fill="#f7d9b3" stroke="#34455b" stroke-width="1.0" id="tensor-rect101" />
+    <text x="1615.0" y="259" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text102">Action Queue</text>
+    <rect x="1190.0" y="310.0" width="560.0" height="42" rx="5.0" fill="#fff9f0" stroke="#34455b" stroke-width="1.0" id="tensor-rect103" />
+    <text x="1470.0" y="336" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text104">Dependency Scoreboard</text>
+    <path d="M1325 226 L1325 240" stroke="#b36b20" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" id="tensor-path105" />
+    <path d="M1325 288 V310" stroke="#b36b20" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" id="tensor-path106" />
+    <path d="M1615 226 L1615 240" stroke="#b36b20" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" id="tensor-path107" />
+    <path d="M1615 288 V310" stroke="#b36b20" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" id="tensor-path108" />
+    <g id="tensor-execution-and-transfer" transform="translate(0 240)"><rect x="1170.0" y="440.0" width="600.0" height="376.0" rx="10.0" fill="#d0ecef" stroke="#56677c" stroke-width="1.0" id="tensor-rect109" />
+    <text x="1185.0" y="466.0" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="start" fill="#233247" id="tensor-text110">Custom tensor accelerator</text>
+    <rect x="1190.0" y="476.0" width="330" height="48.0" rx="5.0" fill="#f0fafb" stroke="#34455b" stroke-width="1.0" id="tensor-rect111" />
+    <rect x="1190.0" y="538.0" width="200" height="52.0" rx="5.0" fill="#f6dce7" stroke="#34455b" stroke-width="1.0" id="tensor-rect112" />
+    <text x="1355" y="505.94000000000005" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text112">Tensor Command Decoder</text>
+    <text x="1290" y="569.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text113">Operand Buffers</text>
+    <rect x="1410" y="538.0" width="160" height="52.0" rx="5.0" fill="#effafb" stroke="#34455b" stroke-width="1.0" id="tensor-rect114" />
+    <text x="1490" y="560" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text115">PE Cluster Control</text>
+    <rect x="1190.0" y="605.0" width="560.0" height="93.0" rx="5.0" fill="#f7d98a" stroke="#34455b" stroke-width="1.0" id="tensor-rect116" />
+    <text x="1470.0" y="648.5" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text117">Matrix Compute Clusters</text>
+    <text x="1470.0" y="664.5" font-family="DejaVu Sans, sans-serif" font-size="13.0" font-weight="500" text-anchor="middle" fill="#233247" id="tensor-text118">Mixed-precision MACs</text>
+    <rect x="1190.0" y="713.0" width="270.0" height="74.0" rx="5.0" fill="#f6dce7" stroke="#34455b" stroke-width="1.0" id="tensor-rect119" />
+    <text x="1325.0" y="744" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text120">Accumulator banks</text>
+    <rect x="1480.0" y="713.0" width="270.0" height="74.0" rx="5.0" fill="#f7d98a" stroke="#34455b" stroke-width="1.0" id="tensor-rect121" />
+    <text x="1615.0" y="745.94" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text122">Tensor Epilogue</text>
+    <text x="1615.0" y="765.94" font-family="DejaVu Sans, sans-serif" font-size="13.0" font-weight="500" text-anchor="middle" fill="#233247" id="tensor-text123">Scale • activation • reduction</text>
+    <rect x="1170.0" y="860.0" width="600.0" height="130.0" rx="10.0" fill="#e8edf6" stroke="#56677c" stroke-width="1.0" id="tensor-rect129" />
+    <text x="1185.0" y="886.0" font-family="DejaVu Sans, sans-serif" font-size="15.0" font-weight="700" text-anchor="start" fill="#233247" id="tensor-text129">Transfer and completion</text>
+    <rect x="1190.0" y="900.0" width="270.0" height="68.0" rx="5.0" fill="#eff5fc" stroke="#34455b" stroke-width="1.0" id="tensor-rect130" />
+    <text x="1325.0" y="929" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text131">Non-coherent Tensor DMA</text>
+    <rect x="1480.0" y="900.0" width="270.0" height="68.0" rx="5.0" fill="#eff5fc" stroke="#34455b" stroke-width="1.0" id="tensor-rect132" />
+    <text x="1615.0" y="919" font-family="DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#233247" id="tensor-text133">Completion / Events</text>
+    <text x="1615.0" y="939" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#233247" id="tensor-text134">Write tracking • visibility ack</text>
+    <path d="M1290 524 V538" stroke="#b36b20" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" id="tensor-path124" />
+    <path d="M1490 524 V538" stroke="#b36b20" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" id="tensor-path125" />
+    <path d="M1290 590 V605" stroke="#287caa" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" id="tensor-path126" />
+    <path d="M1490 590 V605" stroke="#b36b20" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" id="tensor-path127" />
+    <path d="M1325 698 L1325 713" stroke="#287caa" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" id="tensor-path128" />
+    <path d="M1460 750 L1480 750" stroke="#287caa" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" id="tensor-path129" />
+    <path d="M1460 934 L1480 934" stroke="#64748b" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" id="tensor-path135" stroke-dasharray="5 4" />
+  <text id="completion-fault-irq" x="1615" y="958" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247">Suspend ≠ complete • fault / IRQ</text><text id="pe-safe-point-detail" x="1490" y="578" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247">Tile progress</text><text id="accumulator-retention-label" x="1325" y="767" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247">Retain until tile writes finish</text><text id="dma-context-tracking-label" x="1325" y="950" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247">Per-context outstanding transfers</text></g><text id="command-metadata" x="1470" y="217" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Context • deadline • dependencies • execution</text><rect id="execution-cost-estimator" x="1190" y="400" width="170" height="54" rx="5" fill="#fff9f0" stroke="#56677c" stroke-width="1" /><text id="execution-cost-estimator-title-0" x="1275.0" y="423.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Execution Cost</text><text id="execution-cost-estimator-title-1" x="1275.0" y="440.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Estimator</text><rect id="deadline-slack-tracker" x="1385" y="400" width="170" height="54" rx="5" fill="#fff9f0" stroke="#56677c" stroke-width="1" /><text id="deadline-slack-tracker-title-0" x="1470.0" y="423.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Deadline / Slack</text><text id="deadline-slack-tracker-title-1" x="1470.0" y="440.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Tracker</text><rect id="resource-residency-tracker" x="1580" y="400" width="170" height="54" rx="5" fill="#fff9f0" stroke="#56677c" stroke-width="1" /><text id="resource-residency-tracker-title-0" x="1665.0" y="423.5" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Resource &amp;</text><text id="resource-residency-tracker-title-1" x="1665.0" y="440.5" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Residency Tracker</text><rect id="scheduling-arbiter" x="1190" y="498" width="560" height="42" rx="5" fill="#fff9f0" stroke="#56677c" stroke-width="1" /><text id="scheduling-arbiter-title-0" x="1470.0" y="524.0" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Configurable Scheduling Arbiter</text><rect id="tile-dispatch-fsm" x="1190" y="568" width="270" height="48" rx="5" fill="#fff9f0" stroke="#56677c" stroke-width="1" /><text id="tile-dispatch-fsm-title-0" x="1325" y="588" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Tile Dispatch FSM</text><path id="scoreboard-to-features" d="M1470 352 V376 H1275" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path id="features-ready-bus" d="M1275 376 H1665" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path id="ready-to-cost" d="M1275 376 V400" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" /><path id="cost-to-arbiter" d="M1275 454 V478" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path id="ready-to-deadline" d="M1470 376 V400" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" /><path id="deadline-to-arbiter" d="M1470 454 V478" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path id="ready-to-resource" d="M1665 376 V400" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" /><path id="resource-to-arbiter" d="M1665 454 V478" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path id="arbiter-feature-bus" d="M1275 478 H1665" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path id="feature-bus-to-arbiter" d="M1470 478 V498" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" /><path id="arbiter-to-tile" d="M1325 540 V568" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" /><rect id="global-timer" x="1570" y="103" width="160" height="26" rx="5" fill="#e8edf6" stroke="#56677c" stroke-width="1" /><text id="global-timer-title-0" x="1650.0" y="121.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Global Timer</text><path id="timer-to-deadline" d="M1730 116 H1778 V364 H1510 V400" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5 4" /><path id="pe-progress-to-scheduler" d="M1490 830 V838 H1790" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" /><path id="dma-progress-to-scheduler" d="M1325 1208 V1250 H1790" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" /><path id="feedback-to-estimator" d="M1790 388 H1230 V400" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5 4" /><path id="feedback-to-resource-tracker" d="M1790 427 H1750" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5 4" /><circle id="scheduler-junction-1790-1174" cx="1790" cy="1174" r="2.6" fill="#64748b" /><circle id="scheduler-junction-1790-1250" cx="1790" cy="1250" r="2.6" fill="#64748b" /><circle id="scheduler-junction-1790-388" cx="1790" cy="388" r="2.6" fill="#64748b" /><circle id="scheduler-junction-1790-427" cx="1790" cy="427" r="2.6" fill="#64748b" /><circle id="scheduler-junction-1470-376" cx="1470" cy="376" r="2.6" fill="#b36b20" /><circle id="scheduler-junction-1275-376" cx="1275" cy="376" r="2.6" fill="#b36b20" /><circle id="scheduler-junction-1665-376" cx="1665" cy="376" r="2.6" fill="#b36b20" /><circle id="scheduler-junction-1275-478" cx="1275" cy="478" r="2.6" fill="#b36b20" /><circle id="scheduler-junction-1470-478" cx="1470" cy="478" r="2.6" fill="#b36b20" /><circle id="scheduler-junction-1665-478" cx="1665" cy="478" r="2.6" fill="#b36b20" /><text x="1325.0" y="278" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247" id="tensor-text100-descriptor-detail">Command descriptors</text><text x="1615.0" y="278" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247" id="tensor-text102-descriptor-detail">Command descriptors</text><path id="cost-estimate-to-slack" d="M1360 427 H1385" fill="none" stroke="#b36b20" stroke-width="2.2" marker-end="url(#oend)" /><text id="tile-suspend-resume-label" x="1325" y="605" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247">Suspend / resume</text><rect id="preemption-context-switch-fsm" x="1480" y="568" width="270" height="48" rx="5" fill="#fff9f0" stroke="#56677c" stroke-width="1" /><text id="preemption-context-switch-fsm-title-0" x="1615.0" y="589.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Preemption &amp; Context</text><text id="preemption-context-switch-fsm-title-1" x="1615.0" y="605.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Switch FSM</text><path id="arbiter-preemption-request" d="M1615 540 V568" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" /><path id="preempt-to-tile-dispatch" d="M1480 592 H1460" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" /><rect id="execution-context-table" x="1550" y="716" width="200" height="48" rx="5" fill="#e9def6" stroke="#56677c" stroke-width="1" /><text id="execution-context-table-title-0" x="1650.0" y="737.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Execution Context</text><text id="execution-context-table-title-1" x="1650.0" y="753.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Table</text><path id="preempt-context-save-restore" d="M1630 616 V716" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" marker-start="url(#ostart)" /><rect id="tile-safe-point-tracker" x="1590" y="778" width="160" height="52" rx="5" fill="#e9def6" stroke="#56677c" stroke-width="1" /><text id="tile-safe-point-tracker-title-0" x="1670.0" y="801.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Tile Boundary /</text><text id="tile-safe-point-tracker-title-1" x="1670.0" y="817.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Safe-Point Tracker</text><path id="pe-progress-to-safe-point" d="M1570 804 H1590" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" /><path id="safe-point-to-preemption" d="M1750 790 H1760 V652 H1735 V616" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" /><path id="epilogue-status-to-feedback" d="M1750 990 H1790" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" /><path id="outstanding-status-to-safe-point" d="M1790 816 H1750" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" /><circle id="preemption-feedback-junction-838" cx="1790" cy="838" r="2.6" fill="#64748b" /><circle id="preemption-feedback-junction-990" cx="1790" cy="990" r="2.6" fill="#64748b" /><circle id="preemption-feedback-junction-816" cx="1790" cy="816" r="2.6" fill="#64748b" /></g>
+  <path d="M1325 616 V668 H1470 V716" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" id="element-292" marker-start="url(#ostart)" />
+  <text x="1340" y="656" font-family="DejaVu Sans, sans-serif" font-size="12.0" font-weight="400" text-anchor="start" fill="#b36b20" id="element-293">Tile commands / backpressure</text>
+  <path d="M1615 787 V838 H1440 V900" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" id="element-294" transform="translate(0 240)" />
+  <text x="1515" y="831" font-family="DejaVu Sans, sans-serif" font-size="12.0" font-weight="400" text-anchor="middle" fill="#233247" id="element-295" transform="translate(0 240)">Tensor output</text>
+  <path d="M1190 564 H1154 V934 H1190" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" marker-start="url(#bstart)" id="element-296" transform="translate(0 240)" />
+  <g id="context-aware-memory-hierarchy" inkscape:groupmode="layer" inkscape:label="Memory hierarchy and RVV tensor cooperation" transform="translate(0 190)">
+    <rect id="memory-container" x="295" y="1352" width="1250" height="502" rx="6" fill="#dceefa" stroke="#597188" stroke-width="1" />
+    <text id="memory-heading" x="315" y="1378" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#233247">Context-Aware Memory Hierarchy</text>
+    <rect id="address-pma-decode" x="320" y="1406" width="300" height="58" rx="6" fill="#e9def6" stroke="#597188" stroke-width="1" />
+    <text id="address-pma-decode-title" x="470" y="1429" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#233247">Address / PMA Decode</text>
+    <rect id="cpu-rvv-scratchpad-port" x="740" y="1406" width="250" height="56" rx="6" fill="#d5f2e5" stroke="#597188" stroke-width="1" />
+    <text id="cpu-rvv-scratchpad-port-title" x="865" y="1430" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">CPU/RVV Scratchpad Port</text>
+    <text id="cpu-rvv-scratchpad-port-line-0" x="865" y="1448" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#233247">Physical • uncached</text>
+    <rect id="dma-scratchpad-port" x="1010" y="1412" width="240" height="44" rx="6" fill="#e2eff9" stroke="#597188" stroke-width="1" />
+    <text id="dma-scratchpad-port-title" x="1130" y="1439" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#233247">DMA Scratchpad Port</text>
+    <rect id="tensor-scratchpad-port" x="1270" y="1412" width="250" height="44" rx="6" fill="#f8d98a" stroke="#597188" stroke-width="1" />
+    <text id="tensor-scratchpad-port-title" x="1395" y="1439" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#233247">Tensor Engine Port</text>
+    <path id="pma-to-cpu-rvv-port" d="M620 1434 H740" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <text id="uncached-route-label" x="680" y="1425" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247">Uncached SPM</text>
+    <path id="pma-to-dcache" d="M442.5 1464 V1508" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <text id="cached-route-label" x="457" y="1493" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#233247">Cacheable DRAM</text>
+    <rect id="l1-dcache" x="320" y="1508" width="225" height="52" rx="6" fill="#d9edce" stroke="#597188" stroke-width="1" />
+    <text id="l1-dcache-title" x="432.5" y="1530" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#233247">L1 D-Cache / MSHRs</text>
+    <rect id="shared-l2-cache" x="320" y="1590" width="225" height="52" rx="6" fill="#b9d9a8" stroke="#597188" stroke-width="1" />
+    <text id="shared-l2-cache-title" x="432.5" y="1612" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#233247">Shared L2 cache</text>
+    <path id="dcache-to-l2" d="M442.5 1560 V1590" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <rect id="scratchpad-bank-arbitration" x="740" y="1495" width="780" height="54" rx="6" fill="#bce3f2" stroke="#597188" stroke-width="1" />
+    <text id="scratchpad-bank-arbitration-title" x="1130" y="1518" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#233247">Bank Arbitration / Routing</text>
+    <text id="scratchpad-bank-arbitration-line-0" x="1130" y="1536" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#233247">Three logical access ports</text>
+    <path id="cpu-rvv-port-to-bank-arbitration" d="M865 1462 V1495" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <path id="dma-port-to-bank-arbitration" d="M1130 1456 V1495" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <path id="tensor-port-to-bank-arbitration" d="M1395 1456 V1495" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <rect id="shared-banked-scratchpad" x="740" y="1580" width="780" height="120" rx="6" fill="#f6dce7" stroke="#597188" stroke-width="1" />
+    <text id="shared-banked-scratchpad-title" x="1130" y="1605" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#233247">Banked Scratchpad SRAM</text>
+    <text id="shared-banked-scratchpad-line-0" x="1130" y="1624" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#233247">Conditioning • intermediates • weights • actions</text>
+    <rect id="system-fabric" x="320" y="1740" width="1200" height="42" rx="6" fill="#b8dff1" stroke="#597188" stroke-width="1" />
+    <text id="system-fabric-title" x="920" y="1767" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#233247">System Interconnect / Memory QoS</text>
+    <path id="l2-to-system-fabric" d="M320 1616 H307 V1761 H320" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <rect id="external-memory-controller" x="670" y="1808" width="500" height="30" rx="6" fill="#eff7fb" stroke="#597188" stroke-width="1" />
+    <text id="external-memory-controller-title" x="920" y="1829" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#233247">Memory Controller</text>
+    <path id="fabric-to-memory-controller" d="M920 1782 V1808" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <rect id="external-dram" x="700" y="1886" width="440" height="46" rx="6" fill="#d1e3f3" stroke="#597188" stroke-width="1" />
+    <text id="external-dram-title" x="920" y="1915" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#233247">External DRAM</text>
+    <path id="memory-controller-to-dram" d="M920 1838 V1886" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <path id="tensor-compute-direct-scratchpad" d="M1770 830 H1815 V1388 H1395 V1412" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <text id="tensor-direct-access-label" x="1590" y="1380" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#287caa">Tensor compute reads / writes</text>
+    <path id="dma-to-system-fabric" d="M1295 1320 H1570 V1761 H1520" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <circle id="dma-fabric-branch" cx="1295" cy="1320" r="3" fill="#287caa" />
+    <text id="dma-fabric-label" x="1584" y="1710" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#287caa" transform="rotate(-90 1584 1710)">DMA external-memory path</text>
+    <rect id="context-residency-manager" x="320" y="1660" width="370" height="54" rx="6" fill="#e9def6" stroke="#597188" stroke-width="1" />
+    <text id="context-residency-manager-title" x="505" y="1683" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#233247">Context Residency Manager</text>
+    <text id="context-residency-manager-allocation" x="505" y="1701" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Ownership • suspended-context pins</text>
+    <path id="residency-control-to-arbitration" d="M690 1687 H710 V1522 H740" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" />
+    <rect id="sram-bank-0" x="756" y="1652" width="228" height="34" rx="6" fill="#fbeaf1" stroke="#597188" stroke-width="1" />
+    <text id="sram-bank-0-label" x="870" y="1675" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">SRAM Bank 0</text>
+    <rect id="sram-bank-1" x="1010" y="1652" width="228" height="34" rx="6" fill="#fbeaf1" stroke="#597188" stroke-width="1" />
+    <text id="sram-bank-1-label" x="1124" y="1675" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">SRAM Bank 1</text>
+    <rect id="sram-bank-N" x="1276" y="1652" width="228" height="34" rx="6" fill="#fbeaf1" stroke="#597188" stroke-width="1" />
+    <text id="sram-bank-N-label" x="1390" y="1675" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">SRAM Bank N</text>
+    <text id="sram-bank-ellipsis" x="1263" y="1675" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#233247">…</text>
+    <path id="bank-bus-to-sram-0" d="M870 1640 V1652" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" />
+    <circle id="bank-bus-junction-0" cx="870" cy="1640" r="2.8" fill="#287caa" />
+    <path id="bank-bus-to-sram-1" d="M1124 1640 V1652" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" />
+    <circle id="bank-bus-junction-1" cx="1124" cy="1640" r="2.8" fill="#287caa" />
+    <path id="bank-bus-to-sram-N" d="M1390 1640 V1652" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" />
+    <circle id="bank-bus-junction-N" cx="1390" cy="1640" r="2.8" fill="#287caa" />
+    <path id="bank-arb-to-sram" d="M1130 1549 V1565 H1532 V1640 H870" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#bstart)" />
+  <text id="pma-regions-detail" x="470" y="1450" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#233247">Cached / uncached DMA + SPM / MMIO</text><text id="l1-cmo-detail" x="432.5" y="1548" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Clean • invalidate • flush</text><text id="l2-cmo-detail" x="432.5" y="1630" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Maintenance propagation</text><rect id="cache-maintenance-controller" x="585" y="1525" width="115" height="78" rx="6" fill="#ffe6c7" stroke="#597188" stroke-width="1" /><text id="cmc-title-a" x="642.5" y="1542" font-family="DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" text-anchor="middle" fill="#233247">Cache</text><text id="cmc-title-b" x="642.5" y="1557" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Maintenance</text><text id="cmc-detail" x="642.5" y="1591" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Zicbom</text><path id="ordering-to-cmc" d="M420 1045 V1318 H280 V1477 H642.5 V1525" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#ostart)" marker-end="url(#oend)" /><path id="cmc-to-l1" d="M585 1550 H565 V1534 H545" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#ostart)" marker-end="url(#oend)" /><path id="cmc-to-l2" d="M585 1578 H575 V1608 H545" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#ostart)" marker-end="url(#oend)" /><text id="cmc-title-c" x="642.5" y="1572" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Controller</text><path id="pma-to-uncached-dram" d="M320 1448 H265 V1725 H370 V1740" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#bstart)" marker-end="url(#bend)" /><text id="uncached-dram-route-label" x="253" y="1640" transform="rotate(-90 253 1640)" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#287caa">Uncached DRAM</text></g>
+  <path d="M545 1235 V1308 H780 V1578 H470 V1602" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" marker-start="url(#bstart)" id="element-333" />
+  <path d="M1295 1208 V1510 H1130 V1602" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" marker-start="url(#bstart)" id="element-334" />
+  <text x="1309" y="1470" font-family="DejaVu Sans, sans-serif" font-size="12.0" font-weight="400" text-anchor="start" fill="#287caa" id="element-335">Tensor DMA</text>
+  <g id="legend" inkscape:groupmode="layer" inkscape:label="Legend" transform="translate(0 505)">
+    <path d="M50 1666 L84 1666" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#pend)" id="element-339" />
+    <text x="95.0" y="1671.0" font-family="DejaVu Sans, sans-serif" font-size="13.0" font-weight="400" text-anchor="start" fill="#7363bf" id="element-340">Instruction / µop flow</text>
+    <path d="M410 1666 L444 1666" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" id="element-341" />
+    <text x="455.0" y="1671.0" font-family="DejaVu Sans, sans-serif" font-size="13.0" font-weight="400" text-anchor="start" fill="#287caa" id="element-342">Memory / operand data</text>
+    <path d="M810 1666 L844 1666" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" id="element-343" />
+    <text x="855.0" y="1671.0" font-family="DejaVu Sans, sans-serif" font-size="13.0" font-weight="400" text-anchor="start" fill="#b36b20" id="element-344">Command / control</text>
+    <path d="M1160 1666 L1194 1666" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5.0 4.0" id="element-345" />
+    <text x="1205.0" y="1671.0" font-family="DejaVu Sans, sans-serif" font-size="13.0" font-weight="400" text-anchor="start" fill="#64748b" id="element-346">Completion / faults</text>
+    <text id="junction-legend" x="1790" y="1666" font-family="DejaVu Sans, sans-serif" font-size="11" text-anchor="end" fill="#506078">Dots = junctions; crossings are unconnected</text>
+  </g>
+  <g id="continuous-system-connections" inkscape:groupmode="layer" inkscape:label="System connections">
+    <path id="icache-refill" d="M883.5 214 H1040 V1330 H730 V1838 H560 V1818 H545" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <text id="icache-refill-label" x="665" y="1323" font-family="DejaVu Sans, sans-serif" font-size="12.0" fill="#287caa">I$ refill</text>
+    <path id="commit-gated-mmio" d="M600 1596 V1588 H815 V1300 H1100 V202 H1190" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" />
+    <text id="commit-gated-mmio-label" x="830" y="1293" font-family="DejaVu Sans, sans-serif" font-size="12.0" fill="#b36b20">Commit-gated MMIO</text>
+    <path id="scheduler-status" d="M1750 1174 H1790 V331 H1750" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5.0 4.0" />
+    <text id="scheduler-status-label" x="1783" y="1510" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#64748b" transform="rotate(-90 1783 1510)">Completion / progress / resources</text>
+    <path id="irq-to-core" d="M1615 1208 V1288 H1120 V1113 H1065" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5.0 4.0" />
+    <text id="irq-to-core-label" x="1310" y="1281" font-family="DejaVu Sans, sans-serif" font-size="12.0" fill="#64748b">IRQ to core</text>
+  </g>
+  <text x="614" y="389" font-family="DejaVu Sans, sans-serif" font-size="12.0" font-weight="400" text-anchor="middle" fill="#7363bf" id="element-64">Decoded µops</text>
+  <g id="firmware-synchronization" inkscape:groupmode="layer" inkscape:label="Firmware synchronization (software)" transform="translate(0 240)">
+    <rect id="firmware-runtime" x="1360" y="1090" width="400" height="100" rx="6" fill="#ffffff" stroke="#597188" stroke-width="1" stroke-dasharray="6 4" />
+    <text id="firmware-runtime-title" x="1560" y="1137.0" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#233247">Firmware Runtime (software)</text>
+    <text id="firmware-runtime-wait" x="1560" y="1153.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#233247">Cache maintenance • fences</text>
+    <path id="tensor-writes-complete" d="M1655 787 V850 H1505 V900" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <text id="tensor-writes-complete-label" x="1668" y="841" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#64748b">Writes visible</text>
+    <path id="completion-to-firmware" d="M1705 968 V1090" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <text id="completion-event-label" x="1715" y="1068" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#64748b">Event ID</text>
+    <path id="firmware-ordered-core-work" d="M1360 1140 H1085 V660 H1065" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" stroke-dasharray="6 4" />
+    <text id="firmware-resume-label" x="1077" y="1045" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#b36b20" transform="rotate(-90 1077 1045)">Ordered CPU / RVV work</text>
+  <text id="firmware-ownership" x="1560" y="1173" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#233247">Wait / resume • buffer ownership</text></g>
+  <g id="speculative-ooo-core" inkscape:groupmode="layer" inkscape:label="Speculative scalar and vector core">
+    <rect id="ooo-control-panel" x="58" y="403" width="972" height="205" rx="6" fill="#e6efcb" stroke="#597188" stroke-width="1" />
+    <text id="ooo-control-heading" x="73" y="429" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#233247">Out-of-Order Control Logic</text>
+    <rect id="issue-execution-panel" x="58" y="640" width="972" height="460" rx="6" fill="#d5f2e5" stroke="#597188" stroke-width="1" />
+    <text id="issue-execution-heading" x="73" y="666" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#233247">Instruction Scheduling and Execution</text>
+    <rect id="lsu-panel" x="58" y="1128" width="972" height="116" rx="6" fill="#e9def6" stroke="#597188" stroke-width="1" />
+    <text id="lsu-heading" x="73" y="1150" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#233247">Load / Store Unit</text>
+    <g id="unified-rename">
+      <rect id="unified-rename-body" x="85" y="445" width="410" height="65" rx="6" fill="#f5f8e8" stroke="#597188" stroke-width="1" />
+      <text id="unified-rename-title" x="290.0" y="474.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">Unified Rename</text>
+      <text id="unified-rename-detail-0" x="290.0" y="490.5" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">INT / FP / V RATs + free lists</text>
+    </g>
+    <g id="instruction-dispatch">
+      <rect id="instruction-dispatch-body" x="85" y="535" width="410" height="47" rx="6" fill="#f5f8e8" stroke="#597188" stroke-width="1" />
+      <text id="instruction-dispatch-title" x="290.0" y="563.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">Dispatch / Tag Routing</text>
+    </g>
+    <g id="unified-rob">
+      <rect id="unified-rob-body" x="570" y="445" width="385.0" height="65" rx="6" fill="#f0e8c8" stroke="#597188" stroke-width="1" />
+      <text id="unified-rob-title" x="762.5" y="474.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">Unified ROB</text>
+      <text id="unified-rob-detail-0" x="762.5" y="490.5" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Vector progress • precise faults</text>
+    </g>
+    <g id="commit-recovery">
+      <rect id="commit-recovery-body" x="570" y="535" width="385.0" height="65" rx="6" fill="#f0e8c8" stroke="#597188" stroke-width="1" />
+      <text id="commit-recovery-title" x="762.5" y="564.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">Commit &amp; Recovery</text>
+      <text id="commit-recovery-detail-0" x="762.5" y="580.5" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Precise traps • store authorization</text>
+    </g>
+    <g id="integer-iq">
+      <rect id="integer-iq-body" x="85" y="710" width="165" height="40" rx="6" fill="#bce6d3" stroke="#597188" stroke-width="1" />
+      <text id="integer-iq-title" x="167.5" y="734.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Integer IQ</text>
+    </g>
+    <g id="fp-iq">
+      <rect id="fp-iq-body" x="275" y="710" width="165" height="40" rx="6" fill="#bce6d3" stroke="#597188" stroke-width="1" />
+      <text id="fp-iq-title" x="357.5" y="734.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">FP IQ</text>
+    </g>
+    <g id="memory-iq">
+      <rect id="memory-iq-body" x="465" y="710" width="165" height="40" rx="6" fill="#bce6d3" stroke="#597188" stroke-width="1" />
+      <text id="memory-iq-title" x="547.5" y="734.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Memory IQ</text>
+    </g>
+    <g id="vector-iq">
+      <rect id="vector-iq-body" x="655" y="710" width="300.0" height="40" rx="6" fill="#bce6d3" stroke="#597188" stroke-width="1" />
+      <text id="vector-iq-title" x="805.0" y="726.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Vector Issue Queue</text>
+      <text id="vector-iq-detail-0" x="805.0" y="742.5" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#233247">Speculative OoO issue</text>
+    </g>
+    <g id="shared-scalar-prfs">
+      <rect id="shared-scalar-prfs-body" x="85" y="790" width="545" height="60" rx="6" fill="#f5dbe6" stroke="#597188" stroke-width="1" />
+      <text id="shared-scalar-prfs-title" x="357.5" y="807" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Scalar Physical Register Files</text>
+    </g>
+    <g id="integer-physical-rf">
+      <rect id="integer-physical-rf-body" x="95" y="820" width="245" height="22" rx="6" fill="#fbeaf1" stroke="#597188" stroke-width="1" />
+      <text id="integer-physical-rf-title" x="217.5" y="835.5" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#233247">Integer PRF</text>
+    </g>
+    <g id="fp-physical-rf">
+      <rect id="fp-physical-rf-body" x="360" y="820" width="260" height="22" rx="6" fill="#fbeaf1" stroke="#597188" stroke-width="1" />
+      <text id="fp-physical-rf-title" x="490.0" y="835.5" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#233247">FP PRF</text>
+    </g>
+    <g id="banked-vprf">
+      <rect id="banked-vprf-body" x="655" y="790" width="150" height="60" rx="6" fill="#f5dbe6" stroke="#597188" stroke-width="1" />
+      <text id="banked-vprf-title" x="730" y="817.0" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#233247">Banked VPRF</text>
+      <text id="banked-vprf-detail-0" x="730" y="833.0" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Operand read</text>
+    </g>
+    <g id="vector-csr-management">
+      <rect id="vector-csr-management-body" x="825" y="790" width="130" height="60" rx="6" fill="#e9def6" stroke="#597188" stroke-width="1" />
+      <text id="vector-csr-management-title" x="890" y="817.0" font-family="DejaVu Sans, sans-serif" font-size="12.3" font-weight="700" text-anchor="middle" fill="#233247">Vector CSRs</text>
+      <text id="vector-csr-management-detail-0" x="890" y="833.0" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247">Versioned vl / vtype</text>
+    </g>
+    <g id="integer-execution">
+      <rect id="integer-execution-body" x="85" y="890" width="165" height="50" rx="6" fill="#f8d98a" stroke="#597188" stroke-width="1" />
+      <text id="integer-execution-title" x="167.5" y="919.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Integer Execution</text>
+    </g>
+    <g id="fp-execution">
+      <rect id="fp-execution-body" x="275" y="890" width="165" height="50" rx="6" fill="#f8d98a" stroke="#597188" stroke-width="1" />
+      <text id="fp-execution-title" x="357.5" y="919.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">FP Execution</text>
+    </g>
+    <g id="scalar-memory-execution">
+      <rect id="scalar-memory-execution-body" x="465" y="890" width="165" height="50" rx="6" fill="#f8d98a" stroke="#597188" stroke-width="1" />
+      <text id="scalar-memory-execution-title" x="547.5" y="920.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Scalar LSU</text>
+    </g>
+    <g id="native-rvv-execution">
+      <rect id="native-rvv-execution-body" x="655" y="890" width="300.0" height="50" rx="6" fill="#f8d98a" stroke="#597188" stroke-width="1" />
+      <text id="native-rvv-execution-title" x="805.0" y="911.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#233247">Native RVV Execution</text>
+      <text id="native-rvv-execution-detail-0" x="805.0" y="927.5" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Pipelining • chaining</text>
+    </g>
+    <g id="shared-memory-ordering">
+      <rect id="shared-memory-ordering-body" x="465" y="964" width="165" height="56" rx="6" fill="#e9def6" stroke="#597188" stroke-width="1" />
+      <text id="shared-memory-ordering-title" x="547.5" y="989.0" font-family="DejaVu Sans, sans-serif" font-size="11.7" font-weight="700" text-anchor="middle" fill="#233247">Memory Disambiguation</text>
+      <text id="shared-memory-ordering-detail-0" x="547.5" y="1005.0" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#233247">Scalar / vector</text>
+    </g>
+    <g id="vector-completion-tracking">
+      <rect id="vector-completion-tracking-body" x="655" y="964" width="300.0" height="56" rx="6" fill="#e9def6" stroke="#597188" stroke-width="1" />
+      <text id="vector-completion-tracking-title" x="805.0" y="989.0" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Vector Completion / Faults</text>
+      <text id="vector-completion-tracking-detail-0" x="805.0" y="1005.0" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Element progress • vstart</text>
+    </g>
+    <g id="bypass-network">
+      <rect id="bypass-network-body" x="85" y="1048" width="165" height="38" rx="6" fill="#e2eff9" stroke="#597188" stroke-width="1" />
+      <text id="bypass-network-title" x="167.5" y="1071.5" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#233247">Bypass / Chaining</text>
+    </g>
+    <g id="writeback-completion">
+      <rect id="writeback-completion-body" x="275" y="1048" width="680.0" height="38" rx="6" fill="#e2eff9" stroke="#597188" stroke-width="1" />
+      <text id="writeback-completion-title" x="615.0" y="1072.0" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Writeback / Result Routing</text>
+    </g>
+    <g id="scalar-load-store-queues">
+      <rect id="scalar-load-store-queues-body" x="78" y="1175.5" width="276" height="44" rx="6" fill="#fbf8ff" stroke="#597188" stroke-width="1" />
+      <text id="scalar-load-store-queues-title" x="216.0" y="1202.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Scalar Load / Store Queues</text>
+    </g>
+    <g id="memory-ordering-pmp">
+      <rect id="memory-ordering-pmp-body" x="396" y="1160" width="295" height="75" rx="6" fill="#fbf8ff" stroke="#597188" stroke-width="1" />
+      <text id="memory-ordering-pmp-title" x="543.5" y="1194.5" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Ordering / PMP</text>
+      <text id="memory-ordering-pmp-detail-0" x="543.5" y="1210.5" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#233247">Fences • CMO ordering</text>
+    </g>
+    <g id="vector-lsu">
+      <rect id="vector-lsu-body" x="733" y="1160" width="222" height="75" rx="6" fill="#fbf8ff" stroke="#597188" stroke-width="1" />
+      <text id="vector-lsu-title" x="844" y="1177" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#233247">Vector LSU</text>
+    </g>
+    <text id="vector-lsu-speculation" x="844" y="1193" font-family="DejaVu Sans, sans-serif" font-size="11.3" font-weight="400" text-anchor="middle" fill="#233247">Speculative loads • replay</text>
+    <text id="vector-lsu-buffering" x="844" y="1208" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#233247">Buffered vector stores</text>
+    <g id="vector-store-authorization">
+      <rect id="vector-store-authorization-body" x="745" y="1216" width="198" height="16" rx="6" fill="#f0e8c8" stroke="#597188" stroke-width="1" />
+      <text id="vector-store-authorization-title" x="844" y="1228.5" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#233247">Store Commit Gate</text>
+    </g>
+    <path id="rename-to-dispatch" d="M290 510 V535" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="dispatch-rob-allocation" d="M495 558 H545 V478 H570" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="rob-to-commit" d="M777.5 510 V535" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <path id="dispatch-to-issue-bus" d="M475 582 V620 H640 V682 H805" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="issue-bus-left" d="M167.5 682 H805" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <text id="dispatched-uops-label" x="655" y="637" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#7363bf">Dispatched µops</text>
+    <path id="dispatch-int" d="M167.5 682 V710" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <circle id="dispatch-junction-int" cx="167.5" cy="682" r="2.5" fill="#7363bf" />
+    <path id="dispatch-fp" d="M357.5 682 V710" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <circle id="dispatch-junction-fp" cx="357.5" cy="682" r="2.5" fill="#7363bf" />
+    <path id="dispatch-mem" d="M547.5 682 V710" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <circle id="dispatch-junction-mem" cx="547.5" cy="682" r="2.5" fill="#7363bf" />
+    <path id="dispatch-vec" d="M805 682 V710" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <circle id="dispatch-junction-vec" cx="805" cy="682" r="2.5" fill="#7363bf" />
+    <path id="issue-to-scalar-read-int" d="M167.5 750 V790" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="read-to-execute-int" d="M167.5 850 V890" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="issue-to-scalar-read-fp" d="M357.5 750 V790" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="read-to-execute-fp" d="M357.5 850 V890" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="issue-to-scalar-read-mem" d="M547.5 750 V790" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="read-to-execute-mem" d="M547.5 850 V890" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="vector-issue-to-vprf" d="M730 750 V790" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="vprf-to-rvv-execution" d="M730 850 V890" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pend)" />
+    <path id="scalar-prfs-to-vector-operands" d="M630 820 H655" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="vector-config-dependencies" d="M890 790 V750" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <path id="scalar-memory-to-ordering" d="M547.5 940 V964" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="vector-memory-to-ordering" d="M655 927 H640 V950 H595 V964" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="rvv-element-completion" d="M805 940 V964" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <path id="integer-result-collection" d="M167.5 940 V1034 H962 V915 H955" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fp-result-collection" d="M357.5 940 V1034" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="memory-result-collection" d="M547.5 1020 V1034" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="results-to-writeback" d="M525 1034 V1048" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="results-to-bypass" d="M167.5 1034 V1048" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <circle id="result-junction-int" cx="167.5" cy="1034" r="2.5" fill="#287caa" />
+    <circle id="result-junction-fp" cx="357.5" cy="1034" r="2.5" fill="#287caa" />
+    <circle id="result-junction-mem" cx="547.5" cy="1034" r="2.5" fill="#287caa" />
+    <circle id="result-junction-wb" cx="525" cy="1034" r="2.5" fill="#287caa" />
+    <path id="bypass-feedback" d="M250 1067 H265 V870 H845 M190 870 H265" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="bypass-to-int" d="M190 870 V890" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="bypass-to-fp" d="M380 870 V890" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="bypass-to-mem" d="M570 870 V890" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="bypass-to-vec" d="M845 870 V890" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="writeback-scalar-prfs" d="M325 1086 V1094 H70 V820 H85" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="writeback-vprf" d="M645 1048 V862 H680 V850" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="writeback-wakeup-bus" d="M300 1086 V1113 H40 V695 H830" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" />
+    <path id="wakeup-int" d="M190 695 V710" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <path id="wakeup-fp" d="M380 695 V710" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <path id="wakeup-mem" d="M570 695 V710" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <path id="wakeup-vec" d="M830 695 V710" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#cend)" stroke-dasharray="5 4" />
+    <path id="ordering-to-lsu" d="M465 992 H260 V1104 H545 V1160" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <path id="scalar-queues-to-ordering" d="M354 1200 H396" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <path id="vector-lsu-to-ordering" d="M733 1200 H691" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" marker-start="url(#bstart)" />
+    <path id="load-return-to-writeback" d="M78 1200 H52 V1118 H400 V1086" fill="none" stroke="#287caa" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#bend)" />
+    <path id="completion-fault-trunk" d="M970 1200 V478 H955" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#cend)" />
+    <path id="vector-progress-to-completion-trunk" d="M955 990 H970" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" />
+    <circle id="completion-junction-vector-progress" cx="970" cy="990" r="2.8" fill="#64748b" />
+    <path id="scalar-writeback-to-completion-trunk" d="M955 1078 H970" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" />
+    <circle id="completion-junction-scalar-writeback" cx="970" cy="1078" r="2.8" fill="#64748b" />
+    <path id="lsu-faults-to-completion-trunk" d="M955 1200 H970" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" />
+    <circle id="completion-junction-lsu-faults" cx="970" cy="1200" r="2.8" fill="#64748b" />
+    <path id="completion-state-to-csr" d="M970 820 H955" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#cend)" />
+    <circle id="completion-junction-csr" cx="970" cy="820" r="2.8" fill="#64748b" />
+    <text id="completion-trunk-label" x="984" y="968" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#64748b" transform="rotate(-90 984 968)">Completion / faults</text>
+    <path id="retirement-recovery-trunk" d="M955 570 H1020 V1224 H943" fill="none" stroke="#b36b20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" />
+    <path id="recovery-flush-vector-iq" d="M1020 728 H955" fill="none" stroke="#b36b20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" />
+    <circle id="recovery-junction-vector-iq" cx="1020" cy="728" r="2.8" fill="#b36b20" />
+    <path id="recovery-flush-vector-lsu" d="M1020 1184 H955" fill="none" stroke="#b36b20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" />
+    <circle id="recovery-junction-vector-lsu" cx="1020" cy="1184" r="2.8" fill="#b36b20" />
+    <path id="rename-map-recovery" d="M570 565 H510 V465 H495" fill="none" stroke="#b36b20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" />
+    <text id="recovery-trunk-label" x="1011" y="1080" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#b36b20" transform="rotate(-90 1011 1080)">Recovery / commit</text>
+  </g>
+  <path d="M546 362 V388 H463.5 V445" fill="none" stroke="#7363bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#pend)" id="element-204" />
+<g id="scheduler-system-feedback"><path id="residency-to-scheduler" d="M690 1877 H705 V1915 H1790 V1174" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" /><path id="scheduler-to-memory-qos" d="M1750 519 H1805 V1940 H1520" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#oend)" /><text id="scheduler-qos-label" x="1775" y="1850" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#233247" transform="rotate(-90 1775 1850)">Context priority</text><path id="preemption-residency-pin-release" d="M1750 600 H1828 V1905 H720 V1890 H690" fill="none" stroke="#b36b20" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#oend)" marker-start="url(#ostart)" /><text id="context-pin-release-label" x="1822" y="1850" transform="rotate(-90 1822 1850)" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#b36b20">Context pin / release</text></g></svg>
